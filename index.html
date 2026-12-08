@@ -466,7 +466,9 @@ footer p.lead{ font-size:13px; color:var(--parchment-dim); max-width:420px; marg
   .timeline{ flex-wrap:wrap; row-gap:34px; }
   .tl-step{ flex:0 0 50%; }
   .cast-grid{ gap:16px; }
-  .cast-card{ flex-basis:42%; }
+  .cast-grid:not([data-tab="owner"]){ justify-content:flex-start; }
+  .cast-card{ flex:0 0 calc((100% - 16px) / 2); }
+  .cast-grid[data-tab="owner"] .cast-card{ flex:1 1 42%; }
   .cast-card .cast-comment{ display:none !important; }
   .cast-overlay{ padding:14px 12px 12px; }
   .cast-roles{ flex-wrap:nowrap; gap:4px; margin-bottom:6px; }
@@ -1160,6 +1162,7 @@ tabBtns.forEach(btn => {
     const cat = btn.dataset.tab;
     castGrid.style.opacity = '0';
     setTimeout(() => {
+      castGrid.dataset.tab = cat;
       castCards.forEach(card => {
         const roles = (card.dataset.cat || '').split(/\s+/).filter(Boolean);
         card.classList.toggle('cat-hidden', !roles.includes(cat));
