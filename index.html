@@ -344,6 +344,7 @@ section{ position:relative; padding:120px 0; scroll-margin-top:74px; isolation:i
   transition:transform .8s var(--ease), filter .5s;
   filter:saturate(.92) brightness(.92);
 }
+.cast-card img.profile-logo{ object-fit:contain; object-position:center 30%; padding:10%; }
 .cast-card:hover img,
 .cast-card:focus-visible img{ transform:scale(1.06); filter:saturate(1) brightness(1); }
 /* 兼任カード: タブごとに表示する写真を切り替える */
@@ -794,6 +795,14 @@ footer p.lead{ font-size:13px; color:var(--parchment-dim); max-width:420px; marg
           <div class="cast-comment">甘いだけじゃ、物足りないでしょう？</div>
         </div>
       </div>
+      <div class="cast-card" data-cat="cast">
+        <img class="profile-logo" src="images/logo.png" alt="L’Allure ロゴ" loading="lazy">
+        <div class="cast-overlay">
+          <div class="cast-roles"><span class="role-badge">CAST</span></div>
+          <div class="cast-name">ねろまる。</div>
+          <div class="cast-comment">「……君の心にも、火つけちゃおうか」</div>
+        </div>
+      </div>
 <div class="cast-card" data-cat="cast" data-service-type="甘やかし悪魔系" data-specialty="聞き専、褒める、距離近" data-recommend="アメと鞭を望む人">
         <img src="images/cast/cast-03.jpg" data-full="images/full/cast-03.jpg" alt="のん。宣材写真" loading="lazy">
         <div class="cast-overlay">
@@ -968,6 +977,14 @@ footer p.lead{ font-size:13px; color:var(--parchment-dim); max-width:420px; marg
           </div>
           <div class="cast-name">しなせよな</div>
           <div class="cast-comment">スタッフとして皆様を楽しませられるよう全力でサポートしていきます！</div>
+        </div>
+      </div>
+      <div class="cast-card cat-hidden" data-cat="staff">
+        <img class="profile-logo" src="images/logo.png" alt="L’Allure ロゴ" loading="lazy">
+        <div class="cast-overlay">
+          <div class="cast-roles"><span class="role-badge staff">STAFF</span></div>
+          <div class="cast-name">ちゃけ</div>
+          <div class="cast-comment">何かお困りの際は、お気軽にお声がけくださいね。</div>
         </div>
       </div>
 <div class="cast-card cat-hidden" data-cat="staff">
